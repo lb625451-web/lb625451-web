@@ -1,23 +1,15 @@
- Olá, sou o Lucas! 
+# Olá, sou o Lucas! 
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, apaixonado por tecnologia, lógica de programação e empenhado em construir soluções web e estruturação de dados sólidas.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, focado em lógica de programação, desenvolvimento web e estruturação de bancos de dados relacionais.
 
----
+##  Tecnologias e Ferramentas
+- **Backend & Linguagens:** PHP (PDO), Linguagem C, JavaScript
+- **Frontend:** HTML5, CSS3
+- **Banco de Dados & Modelagem:** PostgreSQL 16, pgAdmin 4, Modelagem Conceitual e Lógica (brModelo)
+- **Ferramentas:** Git, GitHub, VS Code
 
-.. Tecnologias e Ferramentas
-* **Linguagens:** C
-* **Frontend:** HTML5, CSS3
-* **Banco de Dados & Modelagem:** DER (Diagrama Entidade-Relacionamento), Modelagem Conceitual e Lógica (*brModelo*), PostgreSQL / pgAdmin
-* **Ferramentas:** Notepad++, Git, GitHub, VS Code.
-
----
-
-.. Meus Projetos em Destaque
-
-* **[Conversor de Moedas em C](https://github.com/lb625451-web/conversor-moedas-c):** Aplicação em linguagem C desenvolvida para operações rápidas via linha de comando, focada em lógica e manipulação de taxas de câmbio.
-* **Projetos Web (HTML/CSS):** Páginas interativas desenvolvidas para treinar estruturação de layouts, design responsivo e estilização
-* **Modelagem de Dados:** Diagramas conceituais e lógicos focados em regras de negócio para sistemas acadêmicos e comerciai.
-
----
-
+##  Projetos em Destaque
+- **[Padaria Pão Dourado](https://github.com/lb625451-web/padaria-pao-dourado.):** Aplicação web dinâmica desenvolvida em PHP (PDO), PostgreSQL, HTML5, CSS3 e JavaScript com catálogo, galeria e páginas de detalhes alimentadas pelo banco de dados.
+- **[Modelagem de Banco de Dados](https://github.com/lb625451-web/modelagem-banco-de-dados):** Diagramas conceituais e lógicos desenvolvidos no brModelo aplicados a regras de negócio.
+- **[Projetos Iniciantes Web (HTML/CSS)](https://github.com/lb625451-web/projetos-iniciantes-web-html-css.):** Páginas responsivas desenvolvidas para prática de estruturação semântica e layout ([ver online](https://lb625451-web.github.io/projetos-iniciantes-web-html-css./)).
 
