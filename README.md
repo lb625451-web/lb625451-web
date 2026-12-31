@@ -1,6 +1,6 @@
 # Olá, sou o Lucas! 
 
-Estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, focado em lógica de programação, desenvolvimento web e estruturação de bancos de dados relacionais.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS), focado em lógica de programação, desenvolvimento web e estruturação de bancos de dados relacionais.
 
 ##  Tecnologias e Ferramentas
 - **Backend & Linguagens:** PHP (PDO), Linguagem C, JavaScript
